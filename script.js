@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const y=document.getElementById("year");if(y)y.textContent=new Date().getFullYear();const t=document.querySelector(".menu-toggle"),n=document.querySelector(".nav");if(t&&n)t.addEventListener("click",()=>{const o=n.classList.toggle("open");t.setAttribute("aria-expanded",String(o));t.textContent=o?"✕":"☰";});});
